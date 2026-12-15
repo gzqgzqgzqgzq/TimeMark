@@ -1,0 +1,6 @@
+-r requirements.txt
+openai>=1.55.3,<3
+oss2==2.19.1
+alibabacloud-imm20200930==4.7.2
+alibabacloud-tea-openapi==0.4.3
+alibabacloud-tea-util==0.3.14
